@@ -1,0 +1,754 @@
+{
+  "home": [
+    {
+      "banners": [
+        {
+          "image": "https://tdesign.gtimg.com/miniprogram/template/retail/home/v2/banner1.png"
+        },
+        {
+          "image": "https://tdesign.gtimg.com/miniprogram/template/retail/home/v2/banner2.png"
+        },
+        {
+          "image": "https://tdesign.gtimg.com/miniprogram/template/retail/home/v2/banner3.png"
+        }
+      ],
+      "tabs": [
+        {
+          "text": "精选推荐",
+          "key": 0
+        },
+        {
+          "text": "人气榜",
+          "key": 1
+        },
+        {
+          "text": "好评榜",
+          "key": 2
+        }
+      ],
+      "activityImage": "https://we-retail-static-1300977798.cos.ap-guangzhou.myqcloud.com/retail-mp/activity/banner.png",
+      "_id": "05bbf791-77ac-4726-a920-51d266c87b58",
+      "createdAt": "2026-01-07T02:28:16.911Z",
+      "updatedAt": "2026-01-07T02:34:41.517Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "food-health",
+      "name": "食品保健类",
+      "image": "https://tdesign.gtimg.com/miniprogram/template/retail/category/category-default.png",
+      "children": [],
+      "mockId": 0,
+      "_id": "52c2a8c9-f78e-47c0-ac9b-815322db121d",
+      "createdAt": "2026-01-07T02:28:16.911Z",
+      "updatedAt": "2026-01-07T02:34:41.517Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "0",
+      "storeId": "1000",
+      "name": "航天神舟牌鱼蛋白粉固体饮料",
+      "image": "https://youke3.picui.cn/s1/2026/01/06/695c78fdae97a.png",
+      "images": [
+        "https://youke3.picui.cn/s1/2026/01/06/695c78fdae97a.png",
+        "https://youke3.picui.cn/s1/2026/01/06/695ca883deca6.png"
+      ],
+      "detailImages": [
+        "https://youke3.picui.cn/s1/2026/01/06/695ca884cd53b.png"
+      ],
+      "price": 95800,
+      "linePrice": 100000,
+      "stock": 510,
+      "sold": 1020,
+      "tags": [
+        "限时抢购"
+      ],
+      "specs": [],
+      "skus": [
+        {
+          "id": "135676631",
+          "image": "https://youke3.picui.cn/s1/2026/01/06/695c78fdae97a.png",
+          "price": 95800,
+          "linePrice": 100000,
+          "stock": 175,
+          "specs": []
+        }
+      ],
+      "mockId": 0,
+      "_id": "a0ca63f3-d05c-435c-8092-5157ea111a7b",
+      "createdAt": "2026-01-07T02:28:16.911Z",
+      "updatedAt": "2026-01-07T02:34:41.517Z"
+    }
+  ],
+  "orders": [
+    {
+      "_id": "0f318b21-b10a-4791-8c6b-a96a612653e3",
+      "id": "ORDER-1768200820343",
+      "orderNo": "ORDER-1768200820343",
+      "orderId": "ORDER-1768200820343",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200820343",
+      "updateTime": "1768200820357",
+      "createdAt": "2026-01-12T06:53:40.357Z",
+      "updatedAt": "2026-01-12T06:53:40.357Z",
+      "totalAmount": "95800",
+      "goodsAmount": "95800",
+      "paymentAmount": "95800",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200820343-0",
+          "orderNo": "ORDER-1768200820343",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 1,
+          "itemTotalAmount": "95800",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "95800",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": ""
+    },
+    {
+      "_id": "3e99b1ba-3b26-4c75-9cac-97ca68f4f5a2",
+      "id": "ORDER-1768200536141",
+      "orderNo": "ORDER-1768200536141",
+      "orderId": "ORDER-1768200536141",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200536141",
+      "updateTime": "1768200536150",
+      "createdAt": "2026-01-12T06:48:56.150Z",
+      "updatedAt": "2026-01-12T06:48:56.150Z",
+      "totalAmount": "479000",
+      "goodsAmount": "479000",
+      "paymentAmount": "479000",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200536141-0",
+          "orderNo": "ORDER-1768200536141",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 5,
+          "itemTotalAmount": "479000",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "479000",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": ""
+    },
+    {
+      "_id": "ad42a3e4-3ad9-4106-a0d3-d53d2c13c964",
+      "id": "ORDER-1768200477904",
+      "orderNo": "ORDER-1768200477904",
+      "orderId": "ORDER-1768200477904",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200477904",
+      "updateTime": "1768200477915",
+      "createdAt": "2026-01-12T06:47:57.915Z",
+      "updatedAt": "2026-01-12T06:47:57.915Z",
+      "totalAmount": "479000",
+      "goodsAmount": "479000",
+      "paymentAmount": "479000",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200477904-0",
+          "orderNo": "ORDER-1768200477904",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 5,
+          "itemTotalAmount": "479000",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "479000",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": "",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    },
+    {
+      "_id": "18c10c75-9359-4232-a4fc-d8ad844cd4f5",
+      "id": "ORDER-1768200447805",
+      "orderNo": "ORDER-1768200447805",
+      "orderId": "ORDER-1768200447805",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200447805",
+      "updateTime": "1768200447813",
+      "createdAt": "2026-01-12T06:47:27.813Z",
+      "updatedAt": "2026-01-12T06:47:27.813Z",
+      "totalAmount": "479000",
+      "goodsAmount": "479000",
+      "paymentAmount": "479000",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200447805-0",
+          "orderNo": "ORDER-1768200447805",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 5,
+          "itemTotalAmount": "479000",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "479000",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": "",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    },
+    {
+      "_id": "a6eaeb3b-6544-41be-8fe6-104aced32377",
+      "id": "ORDER-1768200444074",
+      "orderNo": "ORDER-1768200444074",
+      "orderId": "ORDER-1768200444074",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200444074",
+      "updateTime": "1768200444081",
+      "createdAt": "2026-01-12T06:47:24.081Z",
+      "updatedAt": "2026-01-12T06:47:24.081Z",
+      "totalAmount": "479000",
+      "goodsAmount": "479000",
+      "paymentAmount": "479000",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200444074-0",
+          "orderNo": "ORDER-1768200444074",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 5,
+          "itemTotalAmount": "479000",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "479000",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": ""
+    },
+    {
+      "_id": "a0ca87e2-9ca5-49e0-ac06-d7258e1e8212",
+      "id": "ORDER-1768200440990",
+      "orderNo": "ORDER-1768200440990",
+      "orderId": "ORDER-1768200440990",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200440990",
+      "updateTime": "1768200440998",
+      "createdAt": "2026-01-12T06:47:20.998Z",
+      "updatedAt": "2026-01-12T06:47:20.998Z",
+      "totalAmount": "479000",
+      "goodsAmount": "479000",
+      "paymentAmount": "479000",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200440990-0",
+          "orderNo": "ORDER-1768200440990",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 5,
+          "itemTotalAmount": "479000",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "479000",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": "",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    },
+    {
+      "_id": "53eb864c-6e19-46c9-9172-4bbe90af8112",
+      "id": "ORDER-1768200304446",
+      "orderNo": "ORDER-1768200304446",
+      "orderId": "ORDER-1768200304446",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200304446",
+      "updateTime": "1768200304455",
+      "createdAt": "2026-01-12T06:45:04.455Z",
+      "updatedAt": "2026-01-12T06:45:04.455Z",
+      "totalAmount": "383200",
+      "goodsAmount": "383200",
+      "paymentAmount": "383200",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200304446-0",
+          "orderNo": "ORDER-1768200304446",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 4,
+          "itemTotalAmount": "383200",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "383200",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": "",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    },
+    {
+      "_id": "dab30f36-219d-4c13-8d0e-859317d9c33b",
+      "id": "ORDER-1768200298687",
+      "orderNo": "ORDER-1768200298687",
+      "orderId": "ORDER-1768200298687",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200298687",
+      "updateTime": "1768200298697",
+      "createdAt": "2026-01-12T06:44:58.697Z",
+      "updatedAt": "2026-01-12T06:44:58.697Z",
+      "totalAmount": "383200",
+      "goodsAmount": "383200",
+      "paymentAmount": "383200",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200298687-0",
+          "orderNo": "ORDER-1768200298687",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 4,
+          "itemTotalAmount": "383200",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "383200",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": "",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    },
+    {
+      "_id": "756cd5d3-8ea8-4cd2-bac2-9f1240238ded",
+      "id": "ORDER-1768200264382",
+      "orderNo": "ORDER-1768200264382",
+      "orderId": "ORDER-1768200264382",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200264382",
+      "updateTime": "1768200264390",
+      "createdAt": "2026-01-12T06:44:24.390Z",
+      "updatedAt": "2026-01-12T06:44:24.390Z",
+      "totalAmount": "383200",
+      "goodsAmount": "383200",
+      "paymentAmount": "383200",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200264382-0",
+          "orderNo": "ORDER-1768200264382",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 4,
+          "itemTotalAmount": "383200",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "383200",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": "",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    },
+    {
+      "_id": "ba1e61e5-0ad2-4989-a832-4745b93ff913",
+      "id": "ORDER-1768200261299",
+      "orderNo": "ORDER-1768200261299",
+      "orderId": "ORDER-1768200261299",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200261299",
+      "updateTime": "1768200261306",
+      "createdAt": "2026-01-12T06:44:21.306Z",
+      "updatedAt": "2026-01-12T06:44:21.306Z",
+      "totalAmount": "383200",
+      "goodsAmount": "383200",
+      "paymentAmount": "383200",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200261299-0",
+          "orderNo": "ORDER-1768200261299",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 4,
+          "itemTotalAmount": "383200",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "383200",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": "",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    },
+    {
+      "_id": "66f3c92f-e5b3-46b7-b7b1-4084fa880f64",
+      "id": "ORDER-1768200247792",
+      "orderNo": "ORDER-1768200247792",
+      "orderId": "ORDER-1768200247792",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200247792",
+      "updateTime": "1768200247800",
+      "createdAt": "2026-01-12T06:44:07.800Z",
+      "updatedAt": "2026-01-12T06:44:07.800Z",
+      "totalAmount": "383200",
+      "goodsAmount": "383200",
+      "paymentAmount": "383200",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200247792-0",
+          "orderNo": "ORDER-1768200247792",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 4,
+          "itemTotalAmount": "383200",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "383200",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": "",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    },
+    {
+      "_id": "bb18ef3c-d7a6-409d-b7cf-324e1649748e",
+      "id": "ORDER-1768200237728",
+      "orderNo": "ORDER-1768200237728",
+      "orderId": "ORDER-1768200237728",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200237728",
+      "updateTime": "1768200237750",
+      "createdAt": "2026-01-12T06:43:57.751Z",
+      "updatedAt": "2026-01-12T06:43:57.751Z",
+      "totalAmount": "383200",
+      "goodsAmount": "383200",
+      "paymentAmount": "383200",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [
+        {
+          "id": "ORDER-1768200237728-0",
+          "orderNo": "ORDER-1768200237728",
+          "spuId": "0",
+          "skuId": "0",
+          "goodsName": "航天神舟牌鱼蛋白粉固体饮料",
+          "goodsPictureUrl": "https://6466-dfhxcx-7gwr0cb34dd24d36-1317897048.tcb.qcloud.la/image/蛋白粉.png?sign=5e92939b7504f6edacb37f701d50482b&t=1768197174&imageView2/2/w/750",
+          "originPrice": "95800",
+          "actualPrice": "95800",
+          "specifications": [],
+          "buyQuantity": 4,
+          "itemTotalAmount": "383200",
+          "itemDiscountAmount": "0",
+          "itemPaymentAmount": "383200",
+          "goodsPaymentPrice": "95800"
+        }
+      ],
+      "logisticsVO": {
+        "receiverName": "测试用户0",
+        "receiverPhone": "17612345678",
+        "receiverProvince": "甘肃省",
+        "receiverCity": "甘南藏族自治州",
+        "receiverCountry": "碌曲县",
+        "receiverAddress": "松日鼎盛大厦0层0号"
+      },
+      "storeId": "local",
+      "storeName": "Local Store",
+      "remark": "",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    },
+    {
+      "_id": "044e4e0f-812d-42d7-8ad3-d8bf796faf42",
+      "id": "TEST-999",
+      "orderNo": "TEST-999",
+      "orderId": "TEST-999",
+      "orderStatus": 10,
+      "orderStatusName": "待发货",
+      "createTime": "1768200054541",
+      "updateTime": "1768200054541",
+      "createdAt": "2026-01-12T06:40:54.541Z",
+      "updatedAt": "2026-01-12T06:40:54.541Z",
+      "totalAmount": "95800",
+      "goodsAmount": "0",
+      "paymentAmount": "0",
+      "freightFee": "0",
+      "discountAmount": "0",
+      "orderItemVOs": [],
+      "logisticsVO": {},
+      "storeId": "",
+      "storeName": "",
+      "remark": "",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    },
+    {
+      "id": "O1767753166034",
+      "orderNo": "O1767753166034",
+      "orderStatus": 5,
+      "orderStatusName": "Pending payment",
+      "totalAmount": 0,
+      "goodsAmount": 0,
+      "paymentAmount": 0,
+      "freightFee": 0,
+      "discountAmount": 0,
+      "createdAt": "2026-01-07T02:32:46.034Z",
+      "items": [],
+      "_id": "f883a81e-7032-4683-83ae-acff0fc3e24c",
+      "updatedAt": "2026-01-07T02:34:41.517Z",
+      "openid": "mock_openid_001",
+      "uid": "mock_openid_001"
+    }
+  ],
+  "rights": [
+    {
+      "id": "R1767753166011",
+      "rightsNo": "R1767753166011",
+      "orderNo": "132222623132329291",
+      "reason": "",
+      "status": "PENDING",
+      "createdAt": "2026-01-07T02:32:46.011Z",
+      "_id": "85a411a1-1268-4792-aef8-b466edcc2a37",
+      "updatedAt": "2026-01-07T02:34:41.517Z"
+    }
+  ],
+  "user": [
+    {
+      "_id": "mock_user_001",
+      "openid": "mock_openid_001",
+      "nickName": "测试用户",
+      "avatarUrl": "https://tdesign.gtimg.com/miniprogram/template/retail/avatar.png",
+      "createTime": "2026-01-11T00:00:00.000Z",
+      "lastLoginTime": "2026-01-13T00:00:00.000Z",
+      "createdAt": "2026-01-11T00:00:00.000Z",
+      "updatedAt": "2026-01-13T00:00:00.000Z"
+    }
+  ],
+  "address": [
+    {
+      "_id": "addr_mock_001",
+      "id": "addr_mock_openid_001_1768200000000",
+      "openid": "mock_openid_001",
+      "phone": "17612345678",
+      "name": "测试用户",
+      "countryName": "中国",
+      "countryCode": "chn",
+      "provinceName": "广东省",
+      "provinceCode": "440000",
+      "cityName": "深圳市",
+      "cityCode": "440300",
+      "districtName": "南山区",
+      "districtCode": "440305",
+      "detailAddress": "科技园南区深圳湾科技生态园10栋A座",
+      "isDefault": 1,
+      "addressTag": "公司",
+      "latitude": "22.531410",
+      "longitude": "113.933960",
+      "deleted": false,
+      "createTime": "2026-01-11T00:00:00.000Z",
+      "updateTime": "2026-01-13T00:00:00.000Z",
+      "createdAt": "2026-01-11T00:00:00.000Z",
+      "updatedAt": "2026-01-13T00:00:00.000Z"
+    }
+  ]
+}
